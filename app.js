@@ -2,7 +2,7 @@ const http = require('http');
 
 const server = http.createServer((req, res) => {
     res.writeHead(200, { 'Content-Type': 'text/plain' });
-    res.end('Hello! This is Muhammad Hasnain DevOps Assignment.');
+    res.end('Testing Pull Request Workflow.');
 });
 
 server.listen(3000, () => {
